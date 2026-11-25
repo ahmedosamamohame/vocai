@@ -1,0 +1,25 @@
+const Map<String, Map<String, String>> entitiesStrings = {
+  'x_entities': {'ar': 'الفروع والكيانات', 'en': 'Branches & entities'},
+  'x_entities_hint': {
+    'ar': 'لكل كيان رابط ورمز QR خاص به. اطبع الرمز في المكان المناسب ليقيّم العملاء مباشرة دون أي اختيار.',
+    'en': 'Each entity has its own link and QR. Print the QR on site and customers rate it directly.',
+  },
+  'x_no_entities': {
+    'ar': 'لا توجد كيانات حتى الآن. اضغط + لإضافة أول فرع أو منتج.',
+    'en': 'No entities yet. Tap + to add your first branch or product.',
+  },
+  'x_add_entity': {'ar': 'إضافة كيان', 'en': 'Add entity'},
+  'x_entity_name': {'ar': 'اسم الكيان', 'en': 'Entity name'},
+  'x_t_branch': {'ar': 'فرع', 'en': 'Branch'},
+  'x_t_product': {'ar': 'منتج', 'en': 'Product'},
+  'x_t_doctor': {'ar': 'دكتور', 'en': 'Doctor'},
+  'x_t_staff': {'ar': 'موظف', 'en': 'Staff'},
+  'x_t_department': {'ar': 'قسم', 'en': 'Department'},
+  'x_t_other': {'ar': 'أخرى', 'en': 'Other'},
+  'x_entity_feedback': {'ar': 'الآراء', 'en': 'Feedback'},
+  'x_avg_rating': {'ar': 'متوسط التقييم', 'en': 'Avg rating'},
+  'x_copy_link': {'ar': 'نسخ الرابط', 'en': 'Copy link'},
+  'x_close': {'ar': 'إغلاق', 'en': 'Close'},
+  'x_entity': {'ar': 'الكيان', 'en': 'Entity'},
+  'x_rating': {'ar': 'التقييم', 'en': 'Rating'},
+};

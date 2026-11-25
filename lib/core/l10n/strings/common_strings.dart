@@ -1,0 +1,32 @@
+const Map<String, Map<String, String>> commonStrings = {
+  'app_name': {'ar': 'فوكاي', 'en': 'Vocai'},
+  'language': {'ar': 'English', 'en': 'العربية'},
+  'retry': {'ar': 'إعادة المحاولة', 'en': 'Retry'},
+  'empty': {'ar': 'لا توجد بيانات حتى الآن', 'en': 'Nothing here yet'},
+  'error_network': {
+    'ar': 'تعذّر الاتصال بالخادم. تأكد من أنه يعمل.',
+    'en': 'Cannot reach the server. Make sure it is running.',
+  },
+  'error_auth': {
+    'ar': 'البريد الإلكتروني أو كلمة المرور غير صحيحة',
+    'en': 'Wrong email or password',
+  },
+  'error_generic': {
+    'ar': 'حدث خطأ ما، حاول مرة أخرى',
+    'en': 'Something went wrong, try again',
+  },
+  'required': {'ar': 'مطلوب', 'en': 'Required'},
+  'cancel': {'ar': 'إلغاء', 'en': 'Cancel'},
+  'continue': {'ar': 'متابعة', 'en': 'Continue'},
+  'save': {'ar': 'حفظ', 'en': 'Save'},
+  'saved': {'ar': 'تم الحفظ', 'en': 'Saved'},
+  'show': {'ar': 'إظهار', 'en': 'Show'},
+  'hide': {'ar': 'إخفاء', 'en': 'Hide'},
+  'copied': {'ar': 'تم النسخ', 'en': 'Copied'},
+  'all': {'ar': 'الكل', 'en': 'All'},
+  'name': {'ar': 'الاسم', 'en': 'Name'},
+  'email': {'ar': 'البريد الإلكتروني', 'en': 'Email'},
+  'password': {'ar': 'كلمة المرور', 'en': 'Password'},
+  'profile': {'ar': 'الحساب', 'en': 'Account'},
+  'copy': {'ar': 'نسخ', 'en': 'Copy'},
+};
